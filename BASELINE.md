@@ -55,6 +55,6 @@ Daftar fitur dan kriteria selesai yang terukur di bawah ditulis ulang pada 6 Des
 
 | Artefak | Keterangan |
 |---------|------------|
-| `docs/prompts/00_initial_spec.md` | Prompt awal dan GDD mini, salinan utuh |
+| `00_initial_spec.md` | Prompt awal dan GDD mini, salinan utuh |
 | Screenshot / ekspor chat Copilot | Prompt awal, 20 Oktober 2026 pukul 07.44 |
 | Commit `BASELINE.md` | Dibuat retrospektif, tanggal commit sesuai riwayat Git |
