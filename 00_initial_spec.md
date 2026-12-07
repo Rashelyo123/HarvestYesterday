@@ -6,7 +6,7 @@
 
 ## Prompt awal (salinan apa adanya)
 
-> Halo coba kamu pahami dan baca Game design ini terlebih dahulu, dan setelah itu kamu bantu buatkan game untuk prototipe nya , hanya butuh 1 level sederhana sajan, Game dengan 2d , character berupa dialog dan mechanic refrencenya seperti Clash of Clans , tidak ada mengendalikan karakter , hanya mengatur dan menanam. ( juga melampirkan file.md yg berisi gdd nya
+> Halo coba kamu pahami dan baca Game design ini terlebih dahulu, dan setelah itu kamu bantu buatkan game untuk prototipe nya , hanya butuh 1 level sederhana saja, Game dengan 2d , character berupa dialog dan mechanic refrencenya seperti Clash of Clans , tidak ada mengendalikan karakter , hanya mengatur dan menanam. ( juga melampirkan file.md yg berisi gdd nya
 
 ## GDD mini (salinan apa adanya)
 
